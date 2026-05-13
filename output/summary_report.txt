@@ -1,0 +1,18 @@
+DATA CLEANING & VISUALIZATION REPORT
+====================================
+
+Original Dataset Rows: 9
+Rows After Removing Duplicates: 8
+
+Missing Values Handled: Yes
+Duplicates Removed: Yes
+Total Outliers Detected (Approx): 0
+
+Generated Output Files:
+- cleaned_dataset.csv
+- missing_values.png
+- outliers_boxplot.png
+- correlation_heatmap.png
+- summary_report.txt
+
+Project Completed Successfully.
